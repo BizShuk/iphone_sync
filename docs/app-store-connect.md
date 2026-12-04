@@ -1,7 +1,7 @@
 # Photo Sync (iphone_sync) — App Store Connect Worksheet
 
-Evidence date: 2026-11-27
-Status: build 4 uploaded & metadata updated; pending build attachment, Release screenshots, and China compliance forms.
+Evidence date: 2026-12-04
+Status: `1.0.0 (5)` 等待審查（已移除描述中的 VPN 字樣、更新審查備註、回覆 Resolution Center 並於 2026-12-04 15:31 GMT+8 重新送審；中國大陸合規與 App 隱私權皆已啟用/發佈）。
 
 ## 1. App Store Connect Parameters
 
@@ -23,7 +23,7 @@ Status: build 4 uploaded & metadata updated; pending build attachment, Release s
 
 | 欄位 | 值 | 佐證 / 備註 |
 | --- | --- | --- |
-| Version / Build | `1.0.0 (4)` | `MARKETING_VERSION = 1.0.0`, build `4` (`VALID` in ASC, 待掛載至版本 1.0.0) |
+| Version / Build | `1.0.0 (5)` | `MARKETING_VERSION = 1.0.0`, ASC 掛載 build `5`（本地 `project.yml` 為 `4`） |
 | Minimum OS | `iOS 18.0` | `project.yml` `deploymentTarget` |
 | Privacy Policy URL | `https://bizshuk.github.io/pkg/copyright/iphone_sync/privacy.html` | HTTP 200（canonical: `https://bizshuk.github.io/pkg/iphone_sync/privacy.html`） |
 | Support / Marketing URL | `https://bizshuk.github.io/pkg/copyright/iphone_sync/index.html` | HTTP 200（canonical: `https://bizshuk.github.io/pkg/iphone_sync/index.html`） |
@@ -38,8 +38,8 @@ Status: build 4 uploaded & metadata updated; pending build attachment, Release s
 | --- | --- | --- |
 | `ITSAppUsesNonExemptEncryption` | `false` | `project.yml` (僅使用 OS Network.framework TLS 1.2 PSK / CryptoKit / Security) |
 | `PrivacyInfo.xcprivacy` | `apps/ios/Sources/PrivacyInfo.xcprivacy` | 宣告 `CA92.1` (`UserDefaults`) 與 `C617.1` (`FileTimestamp`) |
-| 中國大陸安全性評估 (`SECURITYASF395E`) | `否` | 尚待於 ASC 合規頁填入 |
-| 中國大陸 AIGC 聲明 (`AIGENERATEFD1DE`) | `否` | 尚待於 ASC 合規頁填入 |
+| 中國大陸安全性評估 (`SECURITYASF395E`) | `否` | 已於 ASC 合規頁啟用（2026-11-27） |
+| 中國大陸 AIGC 聲明 (`AIGENERATEFD1DE`) | `否` | 已於 ASC 合規頁啟用（2026-11-27） |
 
 ## 4. App Review Parameters
 
@@ -64,7 +64,7 @@ Status: build 4 uploaded & metadata updated; pending build attachment, Release s
 
 ## App Privacy
 
-- Answer in ASC: `Data Not Collected`, `Tracking: No` (待於網頁端確認發布).
+- Answer in ASC: `Data Not Collected`, `Tracking: No`（已於 ASC 網頁端發佈）.
 
 ## Privacy Manifest
 

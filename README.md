@@ -423,7 +423,7 @@ Delete After Sync is off by default. When you turn it on, Photo Sync only offers
 
 REQUIREMENTS
 - A Mac running macOS 14 or later, or a PC running Windows 11, with the free receiver app installed from <RECEIVER_URL>.
-- Both devices on the same Wi-Fi network, with Bonjour reachable. Guest networks, client isolation, and some VPN configurations will block discovery.
+- Both devices on the same Wi-Fi network, with Bonjour reachable. Guest networks or client isolation will block discovery.
 ```
 
 ### 5.3 App Privacy（Privacy Nutrition Label）
