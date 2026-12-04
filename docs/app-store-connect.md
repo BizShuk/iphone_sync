@@ -90,3 +90,34 @@ Status: build 4 uploaded & metadata updated; pending build attachment, Release s
 ## Account Deletion
 
 - Not applicable: Photo Sync creates no developer-operated account.
+
+## App Store Description
+
+```text
+Photo Sync copies the original resources of the albums you choose to a computer you own on the same local network. There is no cloud, no account, and no developer relay. Your photos go from your iPhone to your own disk and nowhere else.
+
+Pair once with the free Mac or Windows receiver, choose the albums you want, and the app transfers everything that is not backed up yet. Run it by hand from the app, from a Control Center button, or from a Shortcut. Turn on Automatic Sync and iOS will pick a moment after the daily time you set.
+
+WHAT GETS BACKED UP
+- Original resources as PhotoKit provides them, including RAW, video, and Live Photo components. The adjustment.plist edit sidecar is not transferred.
+- Multiple albums at once, each into its own folder on the receiver.
+- Only what is missing. Re-running the sync adds new items and leaves everything else untouched.
+
+HOW IT STAYS SAFE
+- Transfers are additive. Photo Sync never deletes or overwrites an existing file on the receiver.
+- Every resource is verified with SHA-256 before it is committed to its final path.
+- Interrupted transfers resume from a durable checkpoint instead of starting over.
+
+HOW IT STAYS PRIVATE
+- Discovery uses Bonjour on your local network. There is no internet relay and no sign-in.
+- Pairing is explicit: the receiver shows a six-digit code that is never sent over the network.
+- After pairing, transfers run over TLS with a pre-shared secret held in the Keychain.
+- Photos that live only in iCloud are skipped rather than downloaded.
+
+OPTIONAL: DELETE AFTER SYNC
+Delete After Sync is off by default. When you turn it on, Photo Sync only offers a photo for deletion after the receiver has confirmed every one of its resources. Deletion always goes through the standard iOS confirmation, removes the item from your whole library rather than one album, and may affect other devices if you use iCloud Photos. Files already written to the receiver are never touched.
+
+REQUIREMENTS
+- A Mac running macOS 14 or later, or a PC running Windows 11, with the free receiver app installed from https://github.com/BizShuk/iphone_sync/releases/latest
+- Both devices on the same Wi-Fi network, with Bonjour reachable. Guest networks or client isolation will block discovery.
+```
