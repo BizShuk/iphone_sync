@@ -5,7 +5,7 @@
 #   ./scripts/run-simulator.sh --build-only # 只建置，不開模擬器
 #   ./scripts/run-simulator.sh --help
 #
-# `SIMULATOR` 環境變數可換機型，預設 iPhone 17 Pro Max（本工作區只維護這一台）。
+# 機型固定為 iPhone 17 Pro Max（本工作區只維護這一台），不接受覆寫。
 #
 # 模擬器建置一律 `CODE_SIGNING_ALLOWED=NO`：模擬器不驗簽章，把 provisioning
 # 拉進來只會讓「程式能不能編過」卡在憑證上。實機請改用 npm run deploy:ios。
@@ -21,7 +21,7 @@ BUNDLE_ID="com.shuk.iphonesync.ios"
 PROJECT="${PROJECT_DIR}/iPhoneSync.xcodeproj"
 APP_NAME="iPhone Sync.app"
 DERIVED_DATA="${DERIVED_DATA:-${PROJECT_DIR}/build/simulator}"
-SIMULATOR="${SIMULATOR:-iPhone 17 Pro Max}"
+readonly SIMULATOR="iPhone 17 Pro Max"
 
 # 本工作區`只維護一台模擬器`，規則見 iphone/CLAUDE.md「模擬器只維護一台」。
 #
@@ -105,11 +105,10 @@ fi
 APP="$(find "${DERIVED_DATA}/Build/Products" -maxdepth 2 -name "${APP_NAME}" -print -quit)"
 [[ -n "${APP}" ]] || fail "找不到建置產物 ${APP_NAME}"
 
-# boot 已經開機的模擬器會回傳非零，這不是錯誤；後續步驟一律針對 booted。
+# boot 已經開機的模擬器會回傳非零，這不是錯誤；後續步驟一律針對同一個 udid。
 step "Booting ${SIMULATOR}"
 xcrun simctl boot "$(simulator_udid)" 2>/dev/null || true
-open -a Simulator
 
 step "Installing and launching ${BUNDLE_ID}"
-xcrun simctl install booted "${APP}"
-xcrun simctl launch booted "${BUNDLE_ID}"
+xcrun simctl install "$(simulator_udid)" "${APP}"
+xcrun simctl launch "$(simulator_udid)" "${BUNDLE_ID}"
