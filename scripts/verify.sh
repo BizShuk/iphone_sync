@@ -78,7 +78,7 @@ xcodegen generate
 ios_test_device_id=""
 for candidate in $(
     xcrun simctl list devices available -j \
-        | jq -r '[.devices[][] | select(.isAvailable and (.name | startswith("iPhone")))] | .[].udid'
+        | jq -r '[.devices[][] | select(.isAvailable and .name == "iPhone 17 Pro Max")] | .[].udid'
 ); do
     if [[ -d "$HOME/Library/Developer/CoreSimulator/Devices/$candidate" ]]; then
         ios_test_device_id="$candidate"
