@@ -1,7 +1,7 @@
 # Photo Sync (iphone_sync) — App Store Connect Worksheet
 
 Evidence date: 2026-12-04
-Status: `1.0.0 (5)` 等待審查（已移除描述中的 VPN 字樣、更新審查備註、回覆 Resolution Center 並於 2026-12-04 15:31 GMT+8 重新送審；中國大陸合規與 App 隱私權皆已啟用/發佈）。
+Status: `1.0.0` 於 ASC 顯示 `已可發佈` (2026-12-30), 但 `Paid Apps Agreement` 未簽署, 簽署前無法在 App Store 供應. 先前紀錄: `1.0.0 (5)` 等待審查（已移除描述中的 VPN 字樣、更新審查備註、回覆 Resolution Center 並於 2026-12-04 15:31 GMT+8 重新送審；中國大陸合規與 App 隱私權皆已啟用/發佈）。
 
 ## 1. App Store Connect Parameters
 
@@ -18,6 +18,8 @@ Status: `1.0.0 (5)` 等待審查（已移除描述中的 VPN 字樣、更新審�
 | Copyright | `Copyright © 2026 BizShuk` | 與 `appstore/copyright.html` 一致 |
 | License | `Apple Standard EULA` | — |
 | EU DSA Trader Status | `Confirmed` | 已於 `https://appstoreconnect.apple.com/business` 完成 |
+| Price | `USD $1.99` | 2026-12-30 於 ASC 由 $19.99 調整, 重新載入後確認. 需先簽 `Paid Apps Agreement` (ASC 狀態 `新`, 未簽署); 收費後須重新自評 EU DSA Trader Status (目前為 non-trader) |
+| Availability | `2` 個地區 (台灣, 新加坡), 排除 `China mainland` | 2026-12-30 於 ASC 確認中國大陸為 `未供應`, 無需變更 |
 
 ## 2. Version & Build Parameters
 
